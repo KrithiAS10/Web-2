@@ -1,0 +1,5 @@
+timestamp,fullName,email,phone,dob,gender,address,country,course,interests,comments
+"2025-11-09 08:55:48",Ram,ram@gmail.com,09766845513,2007-05-09,Male,Bagalkote,India,"Civil Engineering",Design,"Interested in Architecture field"
+"2025-11-09 08:57:16",Krithi,krithi@gmail.com,8296979703,2005-06-10,Female,Manglore,India,"Computer Science",Programming,"Focussing on devops"
+"2025-11-09 09:00:25",Bob,bob@gmail.com,6688492761,2006-08-16,Male,"New York",USA,"Business Administration",Business,Nothing
+"2025-11-09 09:04:47",Akanksha,ak@gmail.com,8694772235,2005-08-26,Female,Udupi,India,"Artificial Intelligence",Programming,-

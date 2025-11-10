@@ -1,0 +1,93 @@
+2025-11-09 08:55:48 - === New Request ===
+2025-11-09 08:55:48 - Request method: POST
+2025-11-09 08:55:48 - POST data: Array
+(
+    [fullName] => Ram
+    [email] => ram@gmail.com
+    [phone] => 09766845513
+    [dob] => 2007-05-09
+    [gender] => Male
+    [address] => Bagalkote
+    [country] => India
+    [course] => Civil Engineering
+    [interests] => Design
+    [comments] => Interested in Architecture field
+    [timestamp] => 9/11/2025, 1:25:48 pm
+)
+
+2025-11-09 08:55:48 - Data sanitized successfully
+2025-11-09 08:55:48 - Attempting to save JSON to: C:\xampp\htdocs\WEB-2/registration_20251109_085548_6910490459278.json
+2025-11-09 08:55:48 - JSON file saved: registration_20251109_085548_6910490459278.json
+2025-11-09 08:55:48 - Opening CSV file: C:\xampp\htdocs\WEB-2/all_registrations.csv (New: Yes)
+2025-11-09 08:55:48 - CSV headers added
+2025-11-09 08:55:48 - CSV data appended
+2025-11-09 08:55:48 - Success! Response: {"status":"success","message":"Registration saved successfully","filename":"registration_20251109_085548_6910490459278.json","csvFile":"all_registrations.csv"}
+2025-11-09 08:57:16 - === New Request ===
+2025-11-09 08:57:16 - Request method: POST
+2025-11-09 08:57:16 - POST data: Array
+(
+    [fullName] => Krithi
+    [email] => krithi@gmail.com
+    [phone] => 8296979703
+    [dob] => 2005-06-10
+    [gender] => Female
+    [address] => Manglore
+    [country] => India
+    [course] => Computer Science
+    [interests] => Programming
+    [comments] => Focussing on devops
+    [timestamp] => 9/11/2025, 1:27:16 pm
+)
+
+2025-11-09 08:57:16 - Data sanitized successfully
+2025-11-09 08:57:16 - Attempting to save JSON to: C:\xampp\htdocs\WEB-2/registration_20251109_085716_6910495c8d24a.json
+2025-11-09 08:57:16 - JSON file saved: registration_20251109_085716_6910495c8d24a.json
+2025-11-09 08:57:16 - Opening CSV file: C:\xampp\htdocs\WEB-2/all_registrations.csv (New: No)
+2025-11-09 08:57:16 - CSV data appended
+2025-11-09 08:57:16 - Success! Response: {"status":"success","message":"Registration saved successfully","filename":"registration_20251109_085716_6910495c8d24a.json","csvFile":"all_registrations.csv"}
+2025-11-09 09:00:25 - === New Request ===
+2025-11-09 09:00:25 - Request method: POST
+2025-11-09 09:00:25 - POST data: Array
+(
+    [fullName] => Bob
+    [email] => bob@gmail.com
+    [phone] => 6688492761
+    [dob] => 2006-08-16
+    [gender] => Male
+    [address] => New York
+    [country] => USA
+    [course] => Business Administration
+    [interests] => Business
+    [comments] => Nothing
+    [timestamp] => 9/11/2025, 1:30:25 pm
+)
+
+2025-11-09 09:00:25 - Data sanitized successfully
+2025-11-09 09:00:25 - Attempting to save JSON to: C:\xampp\htdocs\WEB-2/registration_20251109_090025_69104a1933d70.json
+2025-11-09 09:00:25 - JSON file saved: registration_20251109_090025_69104a1933d70.json
+2025-11-09 09:00:25 - Opening CSV file: C:\xampp\htdocs\WEB-2/all_registrations.csv (New: No)
+2025-11-09 09:00:25 - CSV data appended
+2025-11-09 09:00:25 - Success! Response: {"status":"success","message":"Registration saved successfully","filename":"registration_20251109_090025_69104a1933d70.json","csvFile":"all_registrations.csv"}
+2025-11-09 09:04:47 - === New Request ===
+2025-11-09 09:04:47 - Request method: POST
+2025-11-09 09:04:47 - POST data: Array
+(
+    [fullName] => Akanksha
+    [email] => ak@gmail.com
+    [phone] => 8694772235
+    [dob] => 2005-08-26
+    [gender] => Female
+    [address] => Udupi
+    [country] => India
+    [course] => Artificial Intelligence
+    [interests] => Programming
+    [comments] => -
+    [timestamp] => 9/11/2025, 1:34:47 pm
+)
+
+2025-11-09 09:04:47 - Data sanitized successfully
+2025-11-09 09:04:47 - Attempting to save JSON to: C:\xampp\htdocs\WEB-2/registration_20251109_090447_69104b1fdb993.json
+2025-11-09 09:04:47 - JSON file saved: registration_20251109_090447_69104b1fdb993.json
+2025-11-09 09:04:47 - Opening CSV file: C:\xampp\htdocs\WEB-2/all_registrations.csv (New: No)
+2025-11-09 09:04:47 - CSV data appended
+2025-11-09 09:04:47 - Success! Response: {"status":"success","message":"Registration saved successfully","filename":"registration_20251109_090447_69104b1fdb993.json","csvFile":"all_registrations.csv"}
